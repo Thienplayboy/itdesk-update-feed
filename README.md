@@ -1,2 +1,3 @@
-# itdesk-update-feed
-Public IT Desk version numbers, release notes and package checksums only. No installers, source code or deployment data.
+# IT Desk release feed
+
+Only public version information, release notes and package checksums. Installer downloads live in a separate repository and may be closed after an update window. No application source or customer data is stored here.
