@@ -1,108 +1,108 @@
 {
-  "id": 487391213,
-  "tag_name": "v0.10.11",
-  "name": "IT Desk v0.10.11",
-  "body": "# IT Desk 0.10.11 \u2014 Hi\u1ec7n b\u1ea3n m\u1edbi kh\u00f4ng c\u1ea7n token GitHub\n\n- M\u1eb7c \u0111\u1ecbnh \u0111\u1ecdc phi\u00ean b\u1ea3n v\u00e0 n\u1ed9i dung thay \u0111\u1ed5i t\u1eeb k\u00eanh th\u00f4ng tin c\u00f4ng khai, kh\u00f4ng y\u00eau c\u1ea7u t\u00e0i kho\u1ea3n ho\u1eb7c token GitHub tr\u00ean server. M\u00e3 ngu\u1ed3n v\u00e0 d\u1eef li\u1ec7u tri\u1ec3n khai v\u1eabn ri\u00eang t\u01b0.\n- T\u1ef1 ki\u1ec3m tra khi kh\u1edfi \u0111\u1ed9ng v\u00e0 khi m\u1edf trang c\u1eadp nh\u1eadt n\u1ebfu d\u1eef li\u1ec7u \u0111\u00e3 c\u0169; ki\u1ec3m tra n\u1ec1n m\u1ed7i 5 ph\u00fat. Qu\u1ea3n tr\u1ecb vi\u00ean th\u1ea5y th\u00f4ng b\u00e1o b\u1ea3n m\u1edbi, s\u1ed1 \u0111\u1ecf v\u00e0 ghi ch\u00fa ph\u00e1t h\u00e0nh.\n- T\u00e1ch th\u00f4ng tin phi\u00ean b\u1ea3n kh\u1ecfi b\u1ed9 c\u00e0i: b\u1ed9 c\u00e0i ch\u1ec9 m\u1edf t\u1ea3i trong \u0111\u1ee3t c\u1eadp nh\u1eadt. Khi k\u00eanh t\u1ea3i \u0111\u00f3ng, v\u1eabn hi\u1ec7n phi\u00ean b\u1ea3n v\u00e0 n\u1ed9i dung, b\u00e1o r\u00f5 \u201cK\u00eanh t\u1ea3i \u0111ang \u0111\u00f3ng\u201d thay v\u00ec y\u00eau c\u1ea7u token. Nh\u00e0 ph\u00e1t h\u00e0nh m\u1edf l\u1ea1i k\u00eanh khi c\u00f3 \u0111\u1ee3t c\u1eadp nh\u1eadt m\u1edbi.\n- C\u00e0i \u0111\u1eb7t v\u1eabn do qu\u1ea3n tr\u1ecb vi\u00ean ch\u1ecdn: x\u00e1c minh \u0111\u00fang g\u00f3i h\u1ec7 \u0111i\u1ec1u h\u00e0nh v\u00e0 SHA-256, sao l\u01b0u database r\u1ed3i m\u1edbi n\u00e2ng c\u1ea5p. Kh\u00f4ng t\u1ef1 c\u00e0i ho\u1eb7c kh\u1edfi \u0111\u1ed9ng l\u1ea1i ch\u1ec9 v\u00ec c\u00f3 b\u1ea3n m\u1edbi.\n- Ubuntu c\u00f3 timer ki\u1ec3m tra \u0111\u1ed9c l\u1eadp, t\u1ef1 ch\u1ea1y c\u00f9ng h\u1ec7 \u0111i\u1ec1u h\u00e0nh; gi\u1eef phi\u00ean c\u1eadp nh\u1eadt \u0111ang ch\u1ea1y v\u00e0 phi\u1ebfu ch\u1ea5p thu\u1eadn c\u00f2n hi\u1ec7u l\u1ef1c. T\u00f4n tr\u1ecdng `ITDESK_UPDATE_AUTO_CHECK=false`.\n- S\u1eeda ki\u1ec3m tra s\u1ee9c kh\u1ecfe sau n\u00e2ng c\u1ea5p Ubuntu \u0111ang d\u00f9ng IP LAN ho\u1eb7c `0.0.0.0`, gi\u1eef nguy\u00ean c\u1ea5u h\u00ecnh \u0111\u1ecba ch\u1ec9 v\u00e0 database. H\u1ed7 tr\u1ee3 c\u1ea3 \u0111\u1ecba ch\u1ec9 IPv6 h\u1ee3p l\u1ec7.\n- Token \u0111\u00e3 l\u01b0u kh\u00f4ng \u0111\u01b0\u1ee3c g\u1eedi t\u1edbi k\u00eanh c\u00f4ng khai. Kh\u00f4ng y\u00eau c\u1ea7u m\u1edf c\u1ed5ng v\u00e0o server \u0111\u1ec3 nh\u1eadn th\u00f4ng b\u00e1o; server ch\u1ec9 k\u1ebft n\u1ed1i HTTPS ra ngo\u00e0i.\n",
-  "published_at": "2026-12-18T04:27:33Z",
+  "id": 487604579,
+  "tag_name": "v0.10.13",
+  "name": "IT Desk v0.10.13",
+  "body": "# IT Desk 0.10.13\n\n## Gi\u00e1m s\u00e1t m\u1ea1ng v\u00e0 h\u1ec7 th\u1ed1ng\n\n- Nh\u00fang b\u1ed9 thu SNMP d\u00f9ng th\u01b0 vi\u1ec7n Prometheus SNMP exporter0.31.0, mi\u1ec5n ph\u00ed,\n  Apache-2.0, trong b\u1ed9 c\u00e0i \u0111\u1ea7y \u0111\u1ee7 Windows Server/Linux. Kh\u00f4ng c\u1ea7n c\u00e0i Go ho\u1eb7c\n  m\u1edf th\u00eam c\u1ed5ng web tr\u00ean server \u0111\u00edch.\n- T\u1ef1 \u00e1p b\u1ed9 ch\u1ec9 s\u1ed1 c\u01a1 b\u1ea3n cho thi\u1ebft b\u1ecb NetXMS c\u00f3 s\u1eb5n; gi\u1eef ch\u1ec9 s\u1ed1 \u0111\u00e3 c\u1ea5u h\u00ecnh,\n  m\u1ee5c t\u1eaft v\u00e0 l\u1ecbch s\u1eed. S\u1eeda \u0111\u1ecdc CPU/RAM t\u1eeb ph\u1ea3n h\u1ed3i `values` v\u00e0 t\u00ean ch\u1ec9 s\u1ed1 RAM Agent.\n- Kh\u00f4ng gh\u00e9p s\u1ed1 \u0111o Agent ch\u1ec9 theo t\u00ean hi\u1ec3n th\u1ecb; ch\u1ec9 d\u00f9ng m\u1eabu t\u00e0i nguy\u00ean m\u1edbi, kh\u00f4ng coi heartbeat m\u1edbi l\u00e0 m\u1eabu CPU/RAM m\u1edbi.\n- Model l\u1ea5y t\u1eeb ki\u1ec3m k\u00ea ph\u1ea7n c\u1ee9ng; kh\u00f4ng d\u00f9ng chu\u1ed7i m\u00f4 t\u1ea3 h\u1ec7 \u0111i\u1ec1u h\u00e0nh l\u00e0m model.\n- T\u00e1ch c\u1ed5ng v\u1eadt l\u00fd kh\u1ecfi VLAN/bridge/loopback. L\u01b0u l\u01b0\u1ee3ng d\u00f9ng hai m\u1eabu b\u1ed9 \u0111\u1ebfm,\n  nh\u1eadn bi\u1ebft reset/discontinuity v\u00e0 \u01b0u ti\u00ean t\u1ed1c \u0111\u1ed9 IF-MIB dung l\u01b0\u1ee3ng cao.\n- Hi\u1ec3n th\u1ecb ngu\u1ed3n s\u1ed1 \u0111o, tu\u1ed5i m\u1eabu v\u00e0 k\u1ebft qu\u1ea3 t\u1eebng nh\u00f3m MIB; kh\u00f4ng bi\u1ebfn gi\u00e1 tr\u1ecb\n  thi\u1ebfu th\u00e0nh0. \u0110\u1ed3ng b\u1ed9 b\u1ed5 sung model/serial t\u1eeb m\u1ed9t chassis ENTITY \u0111\u00e3 x\u00e1c \u0111\u1ecbnh.\n- CPU/RAM/uptime c\u1ee7a ch\u00ednh m\u00e1y ch\u1ee7 \u0111\u01b0\u1ee3c \u0111o c\u1ee5c b\u1ed9 khi d\u00f9ng l\u00f5i NetXMS c\u00f9ng m\u00e1y.\n\nBao g\u1ed3m t\u00ednh n\u0103ng h\u1ed3 s\u01a1 nh\u00e2n vi\u00ean v\u00e0 li\u00ean k\u1ebft/g\u00e1n thi\u1ebft b\u1ecb c\u1ee7a0.10.12: ph\u00f2ng ban,\ns\u1ed1 \u0111i\u1ec7n tho\u1ea1i, ch\u1ee9c v\u1ee5; ch\u1ecdn nhi\u1ec1u thi\u1ebft b\u1ecb, \u0111i\u1ec1n ng\u01b0\u1eddi nh\u1eadn v\u00e0o phi\u1ebfu b\u00e0n giao;\nt\u1ef1 \u0111\u1ed3ng b\u1ed9 ki\u1ec3m k\u00ea NetXMS v\u00e0o t\u00e0i s\u1ea3n v\u1edbi b\u1ea3o to\u00e0n th\u00f4ng tin nh\u1eadp tay.\n\n## Gi\u1edbi h\u1ea1n tri\u1ec3n khai\n\nC\u1ea7n d\u00f9ng **b\u1ed9 c\u00e0i \u0111\u1ea7y \u0111\u1ee7** \u0111\u1ec3 th\u00eam th\u00e0nh ph\u1ea7n SNMP tr\u00ean b\u1ea3n c\u0169. Thi\u1ebft b\u1ecb ph\u1ea3i cho\nph\u00e9p SNMP/Agent t\u1eeb server v\u00e0 cung c\u1ea5p c\u00e1c MIB t\u01b0\u01a1ng \u1ee9ng. Kh\u00f4ng c\u00f3 CPU/RAM tr\u00ean\ncamera ho\u1eb7c switch kh\u00f4ng h\u1ed7 tr\u1ee3 MIB v\u1eabn \u0111\u01b0\u1ee3c ghi r\u00f5 l\u00e0 thi\u1ebfu.\n\n\u0110\u00e3 th\u00eam m\u00e0n **Th\u00eam \u2192 \u1ea2o h\u00f3a \u00b7 Proxmox**: k\u1ebft n\u1ed1i API token PVEAuditor qua HTTPS,\nxem host, QEMU VM, LXC, datastore, CPU/RAM/uptime v\u00e0 l\u1ecbch s\u1eed 5 ph\u00fat/m\u1eabu trong 48 gi\u1edd.\nCh\u1ee9ng ch\u1ec9 CA ri\u00eang \u0111\u01b0\u1ee3c h\u1ed7 tr\u1ee3; token kh\u00f4ng \u0111\u01b0\u1ee3c tr\u1ea3 v\u1ec1 tr\u00ecnh duy\u1ec7t. Kh\u00f4ng c\u00f3\nthao t\u00e1c kh\u1edfi \u0111\u1ed9ng/t\u1eaft/x\u00f3a VM. Xem PROXMOX_MONITORING.md.\n\nAPI qu\u1ea3n tr\u1ecb vCenter/Hyper-V ch\u01b0a \u0111\u01b0\u1ee3c t\u00edch h\u1ee3p. Xem MONITORING_COLLECTORS.md.\nVi\u1ec7c th\u1eed thi\u1ebft b\u1ecb t\u1ea1i m\u00e1y ph\u00e1t tri\u1ec3n kh\u00f4ng x\u00e1c nh\u1eadn k\u1ebft n\u1ed1i m\u1ea1ng c\u00f4ng ty.\n\n## T\u00e0i s\u1ea3n, Agent v\u00e0 th\u00f4ng b\u00e1o\n\n- Nh\u00f3m t\u00e0i s\u1ea3n theo site/ph\u00f2ng ban, l\u1ecdc ph\u00f2ng ban theo site; gi\u1eef ph\u1ea1m vi quy\u1ec1n.\n- M\u1eb7c \u0111\u1ecbnh kh\u1ea5u hao 5 n\u0103m t\u1eeb ng\u00e0y mua theo th\u00e1ng \u0111\u1ee7; s\u1eeda gi\u00e1 tr\u1ecb 0 m\u1eb7c \u0111\u1ecbnh c\u0169,\n  gi\u1eef ph\u01b0\u01a1ng ph\u00e1p th\u1ee7 c\u00f4ng \u0111\u00e3 ch\u1ecdn. Thi\u1ebfu gi\u00e1/ng\u00e0y mua hi\u1ec7n ch\u1edd b\u1ed5 sung.\n- Camera qu\u00e9t c\u00f3 khung xanh, \u0111\u1ecdc \u0111\u00fang v\u00f9ng qu\u00e9t; nh\u1eadn m\u00e3 th\u00ec d\u1eebng v\u00e0 ch\u1edd x\u00e1c nh\u1eadn.\n  C\u00f3 ch\u1ebf \u0111\u1ed9 gi\u1ea3m chuy\u1ec3n \u0111\u1ed9ng, ch\u1ee5p \u1ea3nh v\u00e0 nh\u1eadp m\u00e1y qu\u00e9t USB offline.\n- Th\u00eam tab Ngu\u1ed3n & Wake-on-LAN: x\u00e1c nh\u1eadn t\u1eaft/kh\u1edfi \u0111\u1ed9ng l\u1ea1i sau 60 gi\u00e2y, h\u1ee7y l\u1ecbch,\n  l\u1ec7nh h\u1ebft h\u1ea1n; g\u1eedi magic packet t\u1eeb server ho\u1eb7c Agent relay t\u1edbi thi\u1ebft b\u1ecb kh\u00e1c.\n  C\u1ea7n Agent m\u1edbi v\u00e0 h\u1ed7 tr\u1ee3 firmware/card m\u1ea1ng/driver; g\u1eedi g\u00f3i kh\u00f4ng x\u00e1c nh\u1eadn b\u1eadt m\u00e1y.\n- Email SMTP/Graph c\u00f3 HTML + v\u0103n b\u1ea3n d\u1ef1 ph\u00f2ng, ti\u00eau \u0111\u1ec1/chi ti\u1ebft/ng\u01b0\u1eddi thao t\u00e1c,\n  li\u00ean k\u1ebft v\u00e0 logo nh\u00fang. T\u00f9y ch\u1ecdn \u1ea3nh h\u1ed3 s\u01a1 thu nh\u1ecf tr\u00ean m\u1ed7i k\u00eanh, preview sandbox\n  trong l\u1ecbch s\u1eed; kh\u00f4ng b\u1eadt \u1ea3nh h\u1ed3 s\u01a1 cho c\u1ea5u h\u00ecnh c\u0169 khi ch\u01b0a ch\u1ecdn.\n\nH\u01b0\u1edbng d\u1eabn v\u00e0 gi\u1edbi h\u1ea1n HTTPS camera, WoWLAN, migration0051/0052:\nASSET_POWER_NOTIFICATIONS.md. C\u00e0i b\u1ea3n server ch\u01b0a \u0111\u1ee7 cho l\u1ec7nh ngu\u1ed3n; c\u1eadp nh\u1eadt\nAgent l\u00ean0.10.13. Ch\u01b0a x\u00e1c nh\u1eadn camera iOS/Android ho\u1eb7c WoWLAN tr\u00ean m\u00e1y c\u00f4ng ty.\n\n\n## Dependency review at publication\n\nNative CI found no reported vulnerability in the 290 enabled Rust packages and no Go vulnerabilities. RustSec still reports the informational maintenance warning [RUSTSEC-2026-0543 for chrono](https://rustsec.org/advisories/RUSTSEC-2026-0543.html); the existing date/time dependency has not been migrated in this release. SQLite/RSA advisories reported for lockfile-only dependencies are not compiled into the enabled application dependency graph. This is a dated dependency audit, not a guarantee of complete system security.\n",
+  "published_at": "2026-12-18T08:42:07Z",
   "draft": false,
   "prerelease": false,
-  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.11",
+  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.13",
   "assets": [
     {
-      "id": 899331186,
+      "id": 900169258,
       "name": "install-one-line.txt",
       "size": 250,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899331186",
-      "digest": "sha256:a293f84679ddfc63461aa8eb8d811a93c476dd281bfda87a548d858bf9bddb83"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900169258",
+      "digest": "sha256:fba4c95a57b537bf96757f465fc2fba38aff6eb638977eddcba08b92902d104e"
     },
     {
-      "id": 899331255,
+      "id": 900169317,
       "name": "install-windows.ps1",
       "size": 1856,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899331255",
-      "digest": "sha256:800d000800dca3d5f571458cec8681242c50d7ee2f6377e6ee39165bd32f13c0"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900169317",
+      "digest": "sha256:4215d7a6f8ad7446bd351aa35afd5b699af049548fdc6ae4a6341a77708ec5ae"
     },
     {
-      "id": 899331325,
+      "id": 900169400,
       "name": "install-windows.ps1.sha256",
       "size": 86,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899331325",
-      "digest": "sha256:acd4e1e9dab0e4e4f9b8348b8e991b201f782a54da913aeb57bcee6c664e4803"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900169400",
+      "digest": "sha256:ac62515df59e3d698630bd57c8a42dcadfe105c7777328efb7c2eb078ef5c625"
     },
     {
-      "id": 899331070,
+      "id": 900169102,
       "name": "install.sh",
       "size": 3951,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899331070",
-      "digest": "sha256:e237291a2619013232c1569f70da98cc3377d9c45953a1bcb3ef2ee541a576b8"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900169102",
+      "digest": "sha256:65a9d8211aad72a4bf29a49280796b138f313a95fd3888229dd88b8b7549b3f3"
     },
     {
-      "id": 899331137,
+      "id": 900169177,
       "name": "install.sh.sha256",
       "size": 77,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899331137",
-      "digest": "sha256:ecad6b57a3ad45635ef22ebffb0ee1d55aaf310b75bf0277917da53dd02fe596"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900169177",
+      "digest": "sha256:37d2b030ea108e98189717b9d94cade6a71f8952258d073e83dbc0e208fdbbc8"
     },
     {
-      "id": 899326734,
-      "name": "itdesk-0.10.11-linux-x86_64.tar.gz",
-      "size": 741874234,
+      "id": 900165332,
+      "name": "itdesk-0.10.13-linux-x86_64.tar.gz",
+      "size": 747048845,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326734",
-      "digest": "sha256:3265933649a6f78649edbd1a7d40ea309545790dda4f243f1029cb75a7645763"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165332",
+      "digest": "sha256:1e4ee585751953dcc666eb433d30f4f3b379cb578d407f0ed5e2c538fc209a6b"
     },
     {
-      "id": 899326741,
-      "name": "itdesk-0.10.11-linux-x86_64.tar.gz.sha256",
+      "id": 900165324,
+      "name": "itdesk-0.10.13-linux-x86_64.tar.gz.sha256",
       "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326741",
-      "digest": "sha256:a1647824efd4ed0a3ab43efe8078772a60a9d3c5b8d65f17efa5b64bf63e637c"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165324",
+      "digest": "sha256:4fe68050b7baf0f1dfb79e6b7badb54f7f9d36816736e644ce01aa44ff839927"
     },
     {
-      "id": 899326740,
-      "name": "itdesk-0.10.11-windows-server-x86_64-setup.zip",
-      "size": 611039254,
+      "id": 900165330,
+      "name": "itdesk-0.10.13-windows-server-x86_64-setup.zip",
+      "size": 616269327,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326740",
-      "digest": "sha256:9a2e6128dcd718dee787eaaa28fd99b2e6a131b0e64f39547e9c08d5a23bd74c"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165330",
+      "digest": "sha256:ac1c8dab7594d580d07693c350c03312c5fc20a6ebb59063a23e1e07ff48e82f"
     },
     {
-      "id": 899326776,
-      "name": "itdesk-0.10.11-windows-server-x86_64-setup.zip.sha256",
+      "id": 900165325,
+      "name": "itdesk-0.10.13-windows-server-x86_64-setup.zip.sha256",
       "size": 113,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326776",
-      "digest": "sha256:006b56bdf58e8e08a813c2df64d942c4c4cc643eb2786414687e44b9b601df29"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165325",
+      "digest": "sha256:7329e4904cac529f7b32bd0813e83816e26cbb6d86db03f69d6a5c6af2cde66e"
     },
     {
-      "id": 899326738,
-      "name": "itdesk-0.10.11-windows-x86_64.zip",
-      "size": 44073394,
+      "id": 900165327,
+      "name": "itdesk-0.10.13-windows-x86_64.zip",
+      "size": 44930514,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326738",
-      "digest": "sha256:0b7d127215cba74f944c9c4f1ac148657e4b177d1b22b69a7e864a10f8bd7731"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165327",
+      "digest": "sha256:50593f210ac38964006cea4efbfbcec6e18fd070021411bf1db5dc4fd85b9b4d"
     },
     {
-      "id": 899326790,
-      "name": "itdesk-0.10.11-windows-x86_64.zip.sha256",
+      "id": 900165357,
+      "name": "itdesk-0.10.13-windows-x86_64.zip.sha256",
       "size": 100,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326790",
-      "digest": "sha256:727eb34fbb2b72e18116dd5e18c05eb742144a45be6a39e7cde164940f41e7ca"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165357",
+      "digest": "sha256:b63976950c5e91514af02e6ee33268288242848c87332f79a29a061632146fba"
     },
     {
-      "id": 899326821,
+      "id": 900165368,
       "name": "release-provenance.json",
       "size": 731,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899326821",
-      "digest": "sha256:fb8101fa38ab9eb55e9321ed9b77af1a17cd533646b906b695053550243b9705"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/900165368",
+      "digest": "sha256:d6a118c4e37f40efd9a2ebbf246ba1a012a7158e9dffab37fa868176ee0bc160"
     }
   ],
   "downloads_open": true
