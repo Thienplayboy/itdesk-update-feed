@@ -1,0 +1,68 @@
+{
+  "id": 487363363,
+  "tag_name": "v0.10.10",
+  "name": "IT Desk v0.10.10",
+  "body": "# IT Desk 0.10.10 \u2014 Gi\u1ea5y ph\u00e9p, t\u00e0i s\u1ea3n v\u00e0 gi\u00e1m s\u00e1t m\u1ea1ng\n\n## Gi\u1ea5y ph\u00e9p t\u1ef1 \u0111\u1ed9ng theo ng\u00e0y\n\n- Tr\u1ea1ng th\u00e1i t\u1ef1 t\u00ednh theo ng\u00e0y b\u1eaft \u0111\u1ea7u/mua v\u00e0 ng\u00e0y h\u1ebft h\u1ea1n: ch\u01b0a \u0111\u1ebfn ng\u00e0y s\u1eed d\u1ee5ng, c\u00f2n hi\u1ec7u l\u1ef1c, s\u1eafp h\u1ebft h\u1ea1n trong 30 ng\u00e0y, \u0111\u00e3 h\u1ebft h\u1ea1n. Ch\u1ec9 Ng\u1eebng s\u1eed d\u1ee5ng \u0111\u01b0\u1ee3c \u0111\u1eb7t th\u1ee7 c\u00f4ng.\n- S\u1eeda h\u1ed3 s\u01a1 c\u0169 b\u1ecb \u0111\u1eb7t H\u1ebft h\u1ea1n d\u00f9 c\u00f2n h\u1ea1n, kh\u00f4ng c\u1ea7n ghi l\u1ea1i d\u1eef li\u1ec7u. Th\u1eddi h\u1ea1n t\u00ednh theo UTC+7, c\u00f2n hi\u1ec7u l\u1ef1c \u0111\u1ebfn h\u1ebft ng\u00e0y k\u1ebft th\u00fac.\n- Th\u00eam c\u1ed9t Gia h\u1ea1n sau, s\u1ed1 ng\u00e0y c\u00f2n l\u1ea1i/qu\u00e1 h\u1ea1n, m\u00e0u m\u1ee9c \u0111\u1ed9 v\u00e0 n\u00fat Gia h\u1ea1n ngay trong danh s\u00e1ch. Th\u1ebb v\u00e0 chi ti\u1ebft c\u0169ng hi\u1ec3n th\u1ecb \u0111\u1ebfm ng\u00e0y; CSV c\u00f3 Days remaining.\n- S\u1ed1 ch\u1ed7 c\u00f3 th\u1ec3 c\u1ea5p, l\u1ecdc tr\u1ea1ng th\u00e1i, ki\u1ec3m tra c\u1ea5p ph\u00e1t v\u00e0 m\u1ee5c c\u1ea7n ch\u00fa \u00fd d\u00f9ng c\u00f9ng quy t\u1eafc ng\u00e0y. Kh\u00f4ng c\u1ea5p gi\u1ea5y ph\u00e9p ch\u01b0a b\u1eaft \u0111\u1ea7u, \u0111\u00e3 h\u1ebft h\u1ea1n ho\u1eb7c ng\u1eebng s\u1eed d\u1ee5ng.\n\n## Nh\u1eafc h\u1ea1n trong t\u00e0i kho\u1ea3n v\u00e0 email\n\n- Th\u00f4ng b\u00e1o t\u00e0i kho\u1ea3n cho ng\u01b0\u1eddi ph\u1ee5 tr\u00e1ch/ng\u01b0\u1eddi t\u1ea1o c\u00f3 quy\u1ec1n \u0111\u1ecdc v\u00e0 qu\u1ea3n tr\u1ecb vi\u00ean: tr\u01b0\u1edbc 7, 3, 1 ng\u00e0y, ng\u00e0y \u0111\u1ebfn h\u1ea1n v\u00e0 m\u1ed7i ng\u00e0y qu\u00e1 h\u1ea1n, t\u1eeb 09:00 UTC+7. Kh\u00f4ng c\u1ea7n b\u1eadt email \u0111\u1ec3 nh\u1eadn trong h\u1ec7 th\u1ed1ng.\n- L\u01b0u th\u00f4ng b\u00e1o b\u1ec1n v\u1eefng, ch\u1ed1ng tr\u00f9ng theo t\u00e0i kho\u1ea3n/gi\u1ea5y ph\u00e9p/ng\u00e0y h\u1ebft h\u1ea1n/ng\u00e0y nh\u1eafc; t\u00f4n tr\u1ecdng quy\u1ec1n \u0111\u1ecdc hi\u1ec7n t\u1ea1i. Gia h\u1ea1n ho\u1eb7c ng\u1eebng s\u1eed d\u1ee5ng s\u1ebd lo\u1ea1i c\u1ea3nh b\u00e1o c\u0169 kh\u1ecfi s\u1ed1 ch\u01b0a \u0111\u1ecdc. B\u1ea5m th\u00f4ng b\u00e1o m\u1edf \u0111\u00fang h\u1ed3 s\u01a1.\n- Email/Telegram ti\u1ebfp t\u1ee5c d\u00f9ng k\u00eanh v\u00e0 ng\u01b0\u1eddi nh\u1eadn \u0111\u00e3 b\u1eadt trong C\u00e0i \u0111\u1eb7t \u2192 Th\u00f4ng b\u00e1o, nh\u00f3m Gi\u1ea5y ph\u00e9p v\u00e0 Nh\u1eafc h\u1ea1n. Gi\u1eef l\u1ecbch nh\u1eafc t\u00f9y ch\u1ec9nh c\u1ee7a k\u00eanh, kh\u00f4ng t\u1ef1 b\u1eadt k\u00eanh hay thay th\u00f4ng tin \u0111\u0103ng nh\u1eadp. B\u1ecf qua gi\u1ea5y ph\u00e9p ch\u01b0a b\u1eaft \u0111\u1ea7u v\u00e0 h\u1ee7y th\u01b0 nh\u1eafc c\u0169 khi th\u1eddi h\u1ea1n thay \u0111\u1ed5i.\n\n## C\u1eadp nh\u1eadt\n\n- Migration47 ch\u1ec9 m\u1edf r\u1ed9ng lo\u1ea1i th\u00f4ng b\u00e1o v\u00e0 th\u00eam kh\u00f3a ch\u1ed1ng tr\u00f9ng; kh\u00f4ng ghi \u0111\u00e8 tr\u1ea1ng th\u00e1i/h\u1ed3 s\u01a1 nghi\u1ec7p v\u1ee5 c\u0169. B\u1ed9 c\u1eadp nh\u1eadt sao l\u01b0u tr\u01b0\u1edbc khi n\u00e2ng c\u1ea5p.\n- Gi\u1eef c\u00e1c d\u1ecbch v\u1ee5 l\u00f5i v\u00e0 c\u01a1 ch\u1ebf kh\u1edfi \u0111\u1ed9ng/ph\u1ee5c h\u1ed3i c\u1ee7a 0.10.9 cho Windows Server v\u00e0 Linux.\n\n## T\u00e0i s\u1ea3n v\u00e0 qu\u00e9t s\u1ed1 s\u00ea-ri\n\n- Gi\u00e1 tr\u1ecb c\u00f2n l\u1ea1i kh\u00f4ng c\u00f2n coi d\u1eef li\u1ec7u thi\u1ebfu l\u00e0 0: ch\u01b0a kh\u1ea5u hao d\u00f9ng gi\u00e1 mua, ch\u01b0a c\u00f3 gi\u00e1 mua hi\u1ec3n th\u1ecb d\u1ea5u g\u1ea1ch; gi\u00e1 tr\u1ecb th\u1ee7 c\u00f4ng c\u0169 (k\u1ec3 c\u1ea3 0) \u0111\u01b0\u1ee3c gi\u1eef.\n- Th\u00eam kh\u1ea5u hao \u0111\u01b0\u1eddng th\u1eb3ng theo th\u00e1ng tr\u00f2n, ng\u00e0y b\u1eaft \u0111\u1ea7u, s\u1ed1 th\u00e1ng v\u00e0 gi\u00e1 tr\u1ecb thu h\u1ed3i t\u1ed1i thi\u1ec3u. Xem tr\u01b0\u1edbc khi l\u01b0u; h\u1ed3 s\u01a1, t\u1ed5ng quan, b\u1ea3ng v\u00e0 CSV d\u00f9ng c\u00f9ng ph\u00e9p t\u00ednh UTC+7. Kh\u00f4ng t\u1ef1 \u00e1p th\u1eddi gian kh\u1ea5u hao cho d\u1eef li\u1ec7u c\u0169.\n- T\u00e1ch ch\u1ee5p m\u00e3 b\u1eb1ng camera \u0111i\u1ec7n tho\u1ea1i v\u00e0 ch\u1ecdn \u1ea3nh. HTTP LAN d\u00f9ng ch\u1ee9c n\u0103ng ch\u1ee5p \u1ea3nh c\u1ee7a thi\u1ebft b\u1ecb; camera li\u00ean t\u1ee5c c\u1ea7n HTTPS. \u0110\u1ecdc \u1ea3nh Code128/Code39/QR b\u1eb1ng ZXing c\u00f3 s\u1eb5n, th\u1eed xoay \u1ea3nh v\u00e0 gi\u1edbi h\u1ea1n k\u00edch th\u01b0\u1edbc gi\u1ea3i m\u00e3; gi\u1eef b\u01b0\u1edbc ki\u1ec3m tra s\u1ed1 s\u00ea-ri tr\u01b0\u1edbc khi l\u01b0u. Kh\u00f4ng g\u1eedi \u1ea3nh ra d\u1ecbch v\u1ee5 ngo\u00e0i.\n- \u0110\u00e3 ki\u1ec3m th\u1eed tr\u00ecnh duy\u1ec7t v\u00e0 \u1ea3nh m\u1eabu, ch\u01b0a nghi\u1ec7m thu camera iPhone/Android v\u1eadt l\u00fd.\n\n## Gi\u00e1m s\u00e1t m\u1ea1ng\n\n- Nh\u1eadn di\u1ec7n RouterOS L009/RB/CCR v\u00e0 CRS/CSS theo SNMP. Hi\u1ec3n th\u1ecb s\u1ed1 giao di\u1ec7n \u0111\u00e3 ph\u00e1t hi\u1ec7n, ph\u00e2n bi\u1ec7t thi\u1ebfu m\u1eabu v\u1edbi link down, kh\u00f4ng t\u1ef1 \u0111i\u1ec1n0.\n- Th\u00eam T\u1ef1 c\u1ea5u h\u00ecnh thu th\u1eadp: uptime, c\u1ed5ng/RX/TX, CPU/RAM HOST-RESOURCES v\u00e0 c\u1ea3m bi\u1ebfn MikroTik h\u1ed7 tr\u1ee3. Gi\u1eef c\u1ea5u h\u00ecnh/l\u1ecbch s\u1eed c\u0169; thi\u1ebft b\u1ecb SNMP m\u1edbi t\u1ef1 thi\u1ebft l\u1eadp sau kh\u00e1m ph\u00e1.\n- SNMP c\u1ea7n ho\u1ea1t \u0111\u1ed9ng; t\u1ed1c \u0111\u1ed9 c\u1ea7n \u00edt nh\u1ea5t hai m\u1eabu b\u1ed9 \u0111\u1ebfm. Ch\u1ec9 s\u1ed1 kh\u00f4ng \u0111\u01b0\u1ee3c thi\u1ebft b\u1ecb h\u1ed7 tr\u1ee3 ti\u1ebfp t\u1ee5c hi\u1ec3n th\u1ecb ch\u01b0a c\u00f3 d\u1eef li\u1ec7u. Ch\u01b0a nghi\u1ec7m thu router t\u1ea1i c\u00f4ng ty.\n",
+  "published_at": "2026-12-18T03:48:43Z",
+  "draft": false,
+  "prerelease": false,
+  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.10",
+  "assets": [
+    {
+      "id": 899201706,
+      "name": "itdesk-0.10.10-linux-x86_64.tar.gz",
+      "size": 741909444,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201706",
+      "digest": "sha256:e6626e26b71ebdb41bfa93667be0860a97da06bc53e8d0e615640fc36a415b88"
+    },
+    {
+      "id": 899201701,
+      "name": "itdesk-0.10.10-linux-x86_64.tar.gz.sha256",
+      "size": 101,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201701",
+      "digest": "sha256:99f3986cd6ffc7c4358232ed8fef1e2cdd794fbf163aa3458cd6668d661f4674"
+    },
+    {
+      "id": 899201700,
+      "name": "itdesk-0.10.10-windows-server-x86_64-setup.zip",
+      "size": 611037373,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201700",
+      "digest": "sha256:014b66d2f93322f628f2a5c11494a1311daa67691243df73754c06b0c7277d05"
+    },
+    {
+      "id": 899201702,
+      "name": "itdesk-0.10.10-windows-server-x86_64-setup.zip.sha256",
+      "size": 113,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201702",
+      "digest": "sha256:780a94d1d4d8e86bec01bfc8df2ecdb7755b8f5b74b0bf3d3d66b65c80265215"
+    },
+    {
+      "id": 899201704,
+      "name": "itdesk-0.10.10-windows-x86_64.zip",
+      "size": 44069514,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201704",
+      "digest": "sha256:5f003e9f87b8960912ff77776b797a7496bb8b3b9611f9cfb109623afb5935cb"
+    },
+    {
+      "id": 899201748,
+      "name": "itdesk-0.10.10-windows-x86_64.zip.sha256",
+      "size": 100,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201748",
+      "digest": "sha256:8f4d391b75b4c1718d47c12cb25ecc4f01f46ebadf63f4f9f3bc9ed8d31e487c"
+    },
+    {
+      "id": 899201749,
+      "name": "release-provenance.json",
+      "size": 866,
+      "state": "uploaded",
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201749",
+      "digest": "sha256:15e4bea4f970c03d7a324b71a66d8aadfc02e35e413aca01ea0af18a41a13058"
+    }
+  ]
+}
