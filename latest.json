@@ -64,5 +64,6 @@
       "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/899201749",
       "digest": "sha256:15e4bea4f970c03d7a324b71a66d8aadfc02e35e413aca01ea0af18a41a13058"
     }
-  ]
+  ],
+  "downloads_open": true
 }
