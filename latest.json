@@ -1,108 +1,108 @@
 {
-  "id": 490624984,
-  "tag_name": "v0.10.15",
-  "name": "IT Desk v0.10.15",
-  "body": "# IT Desk0.10.15\n\n- Th\u00eam n\u00fat l\u1ea5y l\u1ec7nh c\u00e0i Agent Ubuntu: \u0111\u1ecba ch\u1ec9 server hi\u1ec7n t\u1ea1i, l\u1ec7nh30ph\u00fat/1m\u00e1y,\n  \u0111\u0103ng k\u00fd t\u1ef1 \u0111\u1ed9ng, ki\u1ec3m SHA-256, t\u1ef1 ch\u1ea1y khi boot, x\u00e1c nh\u1eadn heartbeat tr\u01b0\u1edbc b\u00e1o online.\n- S\u1eeda \u0111\u01b0\u1eddng d\u1eabn module Agent Ubuntu b\u1ecb thi\u1ebfu khi\u1ebfn trang \u0111\u0103ng nh\u1eadp quay ch\u1edd;\n  ki\u1ec3m tra to\u00e0n b\u1ed9 c\u00e2y module JavaScript qua HTTP th\u1eadt trong b\u1ed9 ki\u1ec3m th\u1eed b\u1ed9 c\u00e0i.\n- Remote Windows t\u00edch h\u1ee3p trong c\u00e0i/n\u00e2ng c\u1ea5p Agent; b\u1ed5 sung \u1edf n\u1ec1n khi thi\u1ebfu,\n  ph\u00e2n bi\u1ec7t \u0111\u00e3 c\u00e0i/\u0111\u00e3 k\u1ebft n\u1ed1i/ch\u01b0a c\u1ea5u h\u00ecnh. Gi\u1eef n\u00fat s\u1eeda cho thi\u1ebft b\u1ecb c\u0169.\n- Remote m\u1eb7c \u0111\u1ecbnh \u0111\u1ebfn khi ng\u1eaft; t\u00f9y ch\u1ecdn30ph\u00fat ho\u1eb7c1/2/4/8gi\u1edd. Gi\u1eef ki\u1ec3m quy\u1ec1n,\n  l\u1ecbch s\u1eed, lease tr\u00ecnh duy\u1ec7t v\u00e0 thu h\u1ed3i phi\u00ean khi m\u1ea5t k\u1ebft n\u1ed1i.\n- Enter trong danh s\u00e1ch ch\u1eb7n website xu\u1ed1ng d\u00f2ng b\u00ecnh th\u01b0\u1eddng; Ctrl+Enter \u00e1p d\u1ee5ng.\n- T\u00e0i s\u1ea3n c\u00f3 tr\u1ea1ng th\u00e1i \u0110ang s\u1eed d\u1ee5ng m\u00e0u xanh l\u00e1, b\u1ed9 l\u1ecdc, th\u1ed1ng k\u00ea v\u00e0 QR t\u01b0\u01a1ng \u1ee9ng.\n- Form t\u00e0i s\u1ea3n g\u1ee3i \u00fd ng\u01b0\u1eddi d\u00f9ng, t\u1ef1 \u0111i\u1ec1n t\u00ean/email/\u0111i\u1ec7n tho\u1ea1i/ph\u00f2ng ban/ch\u1ee9c v\u1ee5;\n  gi\u1eef t\u00ean \u0111\u00e3 ch\u1ecdn tr\u01b0\u1edbc d\u1eef li\u1ec7u \u0111\u0103ng nh\u1eadp do Agent g\u1eedi v\u1ec1.\n- Thi\u1ebft k\u1ebf l\u1ea1i b\u1ea3ng c\u1ed5ng: nh\u00e3n ng\u1eafn, t\u00ean g\u1ed1c/alias trong chi ti\u1ebft, v\u00f9ng b\u1ea5m l\u1edbn,\n  b\u1ed1 c\u1ee5c \u0111i\u1ec7n tho\u1ea1i; gi\u1eef d\u00e2y NOC b\u00e1m \u0111\u00fang c\u1ed5ng. Ph\u00e2n bi\u1ec7t thi\u1ebfu d\u1eef li\u1ec7u v\u1edbi s\u1ed1 0.\n- Thu ri\u00eang hardware/firmware/software t\u1eeb ENTITY-MIB, gi\u1eef t\u1eebng chassis trong stack;\n  t\u00e1ch phi\u00ean b\u1ea3n s\u1ea3n ph\u1ea9m NetXMS \u0111\u1ec3 tr\u00e1nh ghi nh\u1ea7m firmware th\u00e0nh ph\u1ea7n c\u1ee9ng.\n- B\u1ed9 c\u00e0i Windows t\u00f4n tr\u1ecdng \u0111\u1ecba ch\u1ec9 bind khi c\u1ea5u h\u00ecnh Remote; phi\u00ean Remote kh\u00f4ng\n  c\u00f2n b\u1ecb t\u1ea7ng WebSocket ng\u1eaft c\u1ee9ng sau 30 ph\u00fat.\n- S\u1eeda quy\u1ec1n th\u01b0 m\u1ee5c ch\u01b0\u01a1ng tr\u00ecnh Linux do updater `UMask=0077` t\u1ea1o ra; b\u1ed5 sung\n  h\u1ed3i quy b\u1ed9 c\u00e0i c\u0169 t\u1ea1o th\u01b0 m\u1ee5c0700 v\u00e0 b\u1ea3n PostgreSQL \u0111\u00e3 c\u00e0i c\u00f3 quy\u1ec1n sai.\n- Gi\u1ea3i ph\u00f3ng b\u1ea3n bi\u00ean d\u1ecbch debug tr\u00ean runner Ubuntu tr\u01b0\u1edbc ki\u1ec3m th\u1eed b\u1ed9 c\u00e0i \u0111\u1ec3\n  tr\u00e1nh s\u1ef1 c\u1ed1 thi\u1ebfu \u0111\u0129a \u0111\u00e3 ch\u1eb7n ph\u00e1t h\u00e0nh0.10.14.\n\nT\u00e0i li\u1ec7u: [Agent, Remote v\u00e0 tr\u1ea1ng th\u00e1i t\u00e0i s\u1ea3n](../AGENT_UBUNTU_REMOTE.md).\nKh\u00f4ng t\u1ef1 c\u00e0i l\u00ean server c\u00f4ng ty. Ch\u1ec9 ph\u00e1t h\u00e0nh sau c\u00e1c ki\u1ec3m th\u1eed native \u0111\u1ea1t;\nkh\u00f4ng coi ki\u1ec3m th\u1eed fixture l\u00e0 b\u1eb1ng ch\u1ee9ng \u0111\u00e3 ki\u1ec3m \u0111i\u1ec7n tho\u1ea1i/thi\u1ebft b\u1ecb/m\u1ea1ng c\u00f4ng ty.\n\n- \u00c1p d\u1ee5ng m\u1eabu NOC Light/Dark: th\u1ebb thi\u1ebft b\u1ecb tho\u00e1ng h\u01a1n, d\u00e2y bo g\u00f3c, nh\u00e3n port/RX/TX r\u00f5; gi\u1eef t\u1ecda \u0111\u1ed9 v\u00e0 d\u00e2y ng\u01b0\u1eddi d\u00f9ng \u0111\u00e3 ch\u1ec9nh.\n- Chat chuy\u1ec3n sang b\u1ed1 c\u1ee5c h\u1ed9p th\u01b0 b\u1ed1n c\u1ed9t; t\u00ecm tin nh\u1eafn, ghim/ch\u01b0a \u0111\u1ecdc/nh\u00e1p/l\u01b0u tr\u1eef, nh\u00e3n, ghi ch\u00fa ri\u00eang, t\u1ec7p, emoji v\u00e0 g\u1ecdi tho\u1ea1i/video hi\u1ec7n c\u00f3. Kh\u00f4ng c\u00f3 Email hay ph\u00e2n h\u1ec7 CRM trong chat.\n- Nh\u00e1p v\u00e0 t\u00f9y ch\u1ecdn h\u1ed9i tho\u1ea1i l\u01b0u ri\u00eang t\u1eebng t\u00e0i kho\u1ea3n; h\u1eb9n gi\u1edd g\u1eedi v\u0103n b\u1ea3n ch\u1ea1y tr\u00ean server, h\u1ee7y tin ch\u1edd g\u1eedi, ki\u1ec3m l\u1ea1i quy\u1ec1n khi \u0111\u1ebfn h\u1ea1n.\n\n- Monitoring: immediate read-only SNMP test in add/edit, source IP and truthful failure diagnostics, optional SNMPv3 context, shared create/edit validation and first collection without waiting for native capability discovery.\n\n- Windows Agent setup: SnakeOps Endpoint Agent branding, approved logo/icon and executable product metadata, readable native installation stages and elapsed time; existing upgrade/task identifiers retained. New download name SnakeOps-Agent-Setup.exe.\n\n- Gi\u00e1m s\u00e1t: th\u00eam nh\u00f3m c\u1ea3m bi\u1ebfn UPS, m\u00e1y in, ENTITY-SENSOR m\u00f4i tr\u01b0\u1eddng, l\u1ed7i/r\u1edbt g\u00f3i interface; gi\u1eef ngu\u1ed3n/th\u1eddi \u0111i\u1ec3m v\u00e0 ph\u00e2n bi\u1ec7t s\u1ed1 thi\u1ebfu, c\u0169, l\u1ed7i. DCI ch\u1ec9 t\u1ea1o t\u1eeb OID raw \u0111\u1ecdc \u0111\u01b0\u1ee3c; gi\u1eef ch\u1ec9 s\u1ed1 \u0111\u00e3 t\u1eaft.\n- Khai b\u00e1o thi\u1ebft b\u1ecb: ch\u1ecdn lo\u1ea1i b\u1eb1ng bi\u1ec3u t\u01b0\u1ee3ng, xem tr\u01b0\u1edbc v\u00e0 g\u1ee3i \u00fd nh\u00f3m c\u1ea3m bi\u1ebfn theo lo\u1ea1i trong Add/Edit, gi\u1eef nguy\u00ean lu\u1ed3ng SNMP v\u00e0 quy\u1ec1n hi\u1ec7n c\u00f3. Ph\u1ea1m vi/\u0111i\u1ec1u ki\u1ec7n t\u1ea1i [MONITORING_SENSORS](../MONITORING_SENSORS.md); kh\u00f4ng tuy\u00ean b\u1ed1 t\u01b0\u01a1ng \u0111\u01b0\u01a1ng to\u00e0n b\u1ed9 PRTG.\n\nGi\u1edbi h\u1ea1n \u0111\u00e3 ghi nh\u1eadn: m\u1ed9t thi\u1ebft b\u1ecb ping \u0111\u01b0\u1ee3c v\u1eabn c\u00f3 th\u1ec3 kh\u00f4ng ph\u1ea3n h\u1ed3i SNMP do c\u1ea5u h\u00ecnh giao th\u1ee9c, quy\u1ec1n \u0111\u1ecdc ho\u1eb7c \u0111\u01b0\u1eddng UDP. Nh\u00f3m ONVIF/vCenter/Hyper-V \u0111\u1ea7y \u0111\u1ee7 ch\u01b0a tri\u1ec3n khai \u0111\u01b0\u1ee3c \u0111\u00e1nh d\u1ea5u r\u00f5 trong danh m\u1ee5c; kh\u00f4ng coi s\u1ed1 l\u01b0\u1ee3ng nh\u00f3m h\u1ed7 tr\u1ee3 l\u00e0 s\u1ed1 c\u1ea3m bi\u1ebfn \u0111\u00e3 thu \u0111\u01b0\u1ee3c tr\u00ean thi\u1ebft b\u1ecb.\n\n- Linux: s\u1eeda thao t\u00e1c m\u1edf kh\u00f3a database c\u1ee7a l\u00f5i NetXMS sau PostgreSQL ph\u1ee5c h\u1ed3i; c\u1eadp nh\u1eadt nguy\u00ean t\u1eed, ki\u1ec3m l\u1ea1i ch\u1ee7 s\u1edf h\u1eefu v\u00e0 th\u1eed l\u1ea1i l\u1ed7i t\u1ea1m th\u1eddi trong ch\u00ednh l\u00f5i. Gi\u1eef ki\u1ec3m th\u1eed d\u1eebng b\u1ea3o tr\u00ec, kh\u00f4ng th\u00eam SQL \u00e9p m\u1edf kh\u00f3a b\u00ean ngo\u00e0i.\n\n- B\u1ed9 c\u00e0i: gi\u1eef \u0111\u1ecbnh d\u1ea1ng phi\u00ean b\u1ea3n t\u01b0\u01a1ng th\u00edch v\u1edbi bootstrap/updater \u0111\u00e3 c\u00e0i; t\u00ean v\u00e0 logo SnakeOps tr\u00ean giao di\u1ec7n kh\u00f4ng \u0111\u1ed5i. \u0110\u00f3ng g\u00f3i CI d\u00f9ng b\u1ea3n nh\u00e1p Release ri\u00eang t\u01b0 theo \u0111\u00fang commit, kh\u00f4ng ph\u1ee5 thu\u1ed9c quota artifact.\n\n### Ch\u1ecdn g\u00f3i c\u1eadp nh\u1eadt\n\nUbuntu: g\u00f3i tar.gz \u0111\u1ea7y \u0111\u1ee7 bao g\u1ed3m c\u00e1c d\u1ecbch v\u1ee5 l\u00f5i v\u00e0 b\u1ed9 thu SNMP m\u1edbi. Windows Server: d\u00f9ng g\u00f3i `windows-server-x86_64-setup.zip` \u0111\u1ec3 n\u00e2ng c\u1ea5p \u0111\u1ea7y \u0111\u1ee7 v\u00e0 gi\u1eef d\u1eef li\u1ec7u/c\u1ea5u h\u00ecnh. G\u00f3i `windows-x86_64.zip` d\u00f9ng b\u1edfi c\u1eadp nh\u1eadt nhanh ch\u1ec9 thay \u1ee9ng d\u1ee5ng v\u00e0 Agent, gi\u1eef nguy\u00ean c\u00e1c l\u00f5i gi\u00e1m s\u00e1t \u0111\u00e3 c\u00e0i; ri\u00eang c\u00e1c nh\u00f3m c\u1ea3m bi\u1ebfn v\u00e0 ph\u00e9p th\u1eed SNMP m\u1edbi c\u1ea7n b\u1ed9 thu \u0111i k\u00e8m b\u1ed9 c\u00e0i \u0111\u1ea7y \u0111\u1ee7. Kh\u00f4ng coi vi\u1ec7c c\u1eadp nh\u1eadt \u1ee9ng d\u1ee5ng th\u00e0nh c\u00f4ng l\u00e0 b\u1eb1ng ch\u1ee9ng thi\u1ebft b\u1ecb \u0111\u00e3 tr\u1ea3 l\u1eddi SNMP.\n\n\nNative platform installation, update, HTTPS and fixed Remote bootstrap checks must all pass before this release is published. Dependency findings are logged by native CI; this is not a certification of complete system security.\n",
-  "published_at": "2026-12-21T02:35:53Z",
+  "id": 490960564,
+  "tag_name": "v0.10.16",
+  "name": "SnakeOps v0.10.16 · Windows Server & Ubuntu",
+  "body": "# SnakeOps 0.10.16\n\n- Sửa bảng giám sát lúc hiện lúc mất CPU, RAM và model trong khi làm mới hoặc một yêu cầu đọc bị lỗi. Giữ thông tin đã xác nhận; số đo hết hạn sẽ hiện thiếu dữ liệu, không được đổi thời điểm thành lần đọc mới.\n- Không gán kết quả trả về trễ cho thiết bị đã đổi IP. Dò SNMP ban đầu không xóa bản dữ liệu đầy đủ đang hiển thị.\n- Giữ mốc bộ đếm mạng của lần đọc thành công để tính tốc độ đúng sau một lần đọc lỗi; không giữ trạng thái cổng Up hoặc tốc độ lưu lượng cũ như số đo mới.\n- Bổ sung nhóm đọc BDCOM NMS-CHASSIS: CPU, RAM theo phần trăm, nhiệt độ, mô tả và firmware/phần cứng/sê-ri từng card. Giữ riêng thông tin card với model và sê-ri chassis; không đoán model từ số cổng.\n- Chọn nhóm cảm biến từ sysObjectID ngay khi dò thiết bị; ưu tiên nhóm của hãng trước các lượt đọc cảm biến tùy chọn. Phân biệt mất kết nối với thu thập một phần, và hiển thị rõ nguồn/thời điểm.\n- Thêm cột hãng và ổ đĩa đã dùng/tổng dung lượng, chi tiết từng filesystem và xuất CSV. Dùng số đọc được từ HOST-RESOURCES-MIB, Agent hoặc máy chủ cục bộ; không cộng trùng phân vùng, bind mount hay dung lượng VM được cấp phát. Thiếu số đo không được coi là 0.\n- Bổ sung nhận dạng hãng từ enterprise OID và model tường minh khi thiếu dữ liệu mạnh hơn; mô tả không ghi đè thông tin phần cứng đã xác nhận.\n- Mặt trước MikroTik L009UiGS/-RM dùng tám cổng ether và một SFP theo tên cổng thật. Giữ bố trí Dell X1026/X1026P đã xác nhận; thiết bị chưa rõ model hoặc thiếu cổng tiếp tục hiển thị sơ đồ logic.\n\n## Cập nhật\n\nUbuntu: gói tar.gz đầy đủ cập nhật ứng dụng và bộ thu SNMP đi kèm. Windows Server: dùng gói `windows-server-x86_64-setup.zip` để nhận bộ thu BDCOM mới và giữ dữ liệu/cấu hình. Gói cập nhật nhanh `windows-x86_64.zip` giữ các lõi đã cài, nên chỉ cập nhật nhanh ứng dụng chưa bổ sung được profile mới vào bộ thu cũ.\n\nKhông tự triển khai lên server công ty. Các phép thử cục bộ/mô phỏng không chứng minh thiết bị thật đã cho phép SNMP: community, phiên bản, ACL, quyền đọc MIB và đường UDP vẫn phải đúng. Không tuyên bố đã nhận được đầy đủ mọi hãng/model hay đã kiểm tra thành công toàn bộ mạng công ty.\n\nChỉ phát hành bộ cài sau khi các kiểm thử Windows, Ubuntu và HTTPS của đúng mã nguồn đạt.\n",
+  "published_at": "2026-12-21T09:27:46Z",
   "draft": false,
   "prerelease": false,
-  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.15",
+  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.16",
   "assets": [
     {
-      "id": 913632611,
+      "id": 915015669,
       "name": "install-one-line.txt",
-      "size": 250,
+      "size": 251,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913632611",
-      "digest": "sha256:7e94c62bb8f4a0ed86c42084e74ee0630bbfe47dc0058c50b272dde18083351c"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015669",
+      "digest": "sha256:246a6a83512b44c9eb5580e8f6119ea92791d5351c39497d58db65eceeff3dfa"
     },
     {
-      "id": 913632662,
+      "id": 915015664,
       "name": "install-windows.ps1",
       "size": 1856,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913632662",
-      "digest": "sha256:f0a6cce2b7b8561b908063bd58a9a77dace7e863e31ff2943253c52066d07255"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015664",
+      "digest": "sha256:337824ec09e3501d6144a2a6b4a54ba1b83e7ba9532c97c28b4e6c82c808eb32"
     },
     {
-      "id": 913632705,
+      "id": 915015667,
       "name": "install-windows.ps1.sha256",
-      "size": 86,
+      "size": 87,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913632705",
-      "digest": "sha256:ebfaf102e72af21f26123019d4b8c97be4efaad552f1c2bc55d085b8c8c6b805"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015667",
+      "digest": "sha256:e26983c658861b52b1e477734b80bf1651926354db043e4faf5701e50da68042"
     },
     {
-      "id": 913632460,
+      "id": 915015663,
       "name": "install.sh",
       "size": 3951,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913632460",
-      "digest": "sha256:854548840dabb130dfd213c07e50a400284ac20808833ab273e4ba7cd5a62875"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015663",
+      "digest": "sha256:38d7bcccc8ce2034631ec2f2ca024b785be6d6b1e021f0e9d53fc474172a8aaa"
     },
     {
-      "id": 913632547,
+      "id": 915015666,
       "name": "install.sh.sha256",
-      "size": 77,
+      "size": 78,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913632547",
-      "digest": "sha256:e928a7b4b164d749068f74b0a2e1facc646bd200f5c2a5d0af45dd0aa41e327b"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015666",
+      "digest": "sha256:ee47dc798021caad47006feb24e907ef643bf4a0aa6e64adf2b75b877b99cfcd"
     },
     {
-      "id": 913627369,
-      "name": "itdesk-0.10.15-linux-x86_64.tar.gz",
-      "size": 750095074,
+      "id": 915015731,
+      "name": "itdesk-0.10.16-linux-x86_64.tar.gz",
+      "size": 750030772,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627369",
-      "digest": "sha256:f548302dba17da437f9f670f78970eeef99bf504785657803a9f5a49423af805"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015731",
+      "digest": "sha256:9d2ad006652067a470c13617f105dcc8abbf2bcfebf3363e3a1878706f16175c"
     },
     {
-      "id": 913627366,
-      "name": "itdesk-0.10.15-linux-x86_64.tar.gz.sha256",
+      "id": 915015741,
+      "name": "itdesk-0.10.16-linux-x86_64.tar.gz.sha256",
       "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627366",
-      "digest": "sha256:4fd5561c1d104f8cf636ae2690bf7e659e6e7b92655056cf252595888ce8049c"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015741",
+      "digest": "sha256:6d73c29792b71d35754a1ed45130748509fb10ed7445ca29d508eb5641136d34"
     },
     {
-      "id": 913627358,
-      "name": "itdesk-0.10.15-windows-server-x86_64-setup.zip",
-      "size": 619200127,
+      "id": 915015740,
+      "name": "itdesk-0.10.16-windows-server-x86_64-setup.zip",
+      "size": 619279154,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627358",
-      "digest": "sha256:b4f6fe12addf481643d82d3e497ca8a56aed48125e028709d6ae5fc27544db30"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015740",
+      "digest": "sha256:2d64ea76a597deaf4e110391d07d99dd1719e3d9669765c4586b7c4bdf7b1c79"
     },
     {
-      "id": 913627363,
-      "name": "itdesk-0.10.15-windows-server-x86_64-setup.zip.sha256",
-      "size": 113,
+      "id": 915015750,
+      "name": "itdesk-0.10.16-windows-server-x86_64-setup.zip.sha256",
+      "size": 114,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627363",
-      "digest": "sha256:1c6203e53d2c88344b6c0f8cf9aac8140dd234b7abd203c2a68f78af089cbf7b"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015750",
+      "digest": "sha256:080b0dc4f399e5e36d5bec904e51d8b5a51d531fbca2a1b53f420b8abd25504e"
     },
     {
-      "id": 913627368,
-      "name": "itdesk-0.10.15-windows-x86_64.zip",
-      "size": 47841734,
+      "id": 915015748,
+      "name": "itdesk-0.10.16-windows-x86_64.zip",
+      "size": 47914986,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627368",
-      "digest": "sha256:d6bbcae7450290b6cd414b0d77da9e94178c0fe766a738a88cabfdcd3edcbaa4"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015748",
+      "digest": "sha256:6fad1af42aa3f0392a04e70e2c4237f2d88a927e02c1b079006ae201004d6743"
     },
     {
-      "id": 913627412,
-      "name": "itdesk-0.10.15-windows-x86_64.zip.sha256",
-      "size": 100,
+      "id": 915015808,
+      "name": "itdesk-0.10.16-windows-x86_64.zip.sha256",
+      "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627412",
-      "digest": "sha256:6c10187480ab5782c2e22640d8f14fe740763feaab0a6535ea1ad29723661364"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015808",
+      "digest": "sha256:e9a5eb06d3a81be02edac1308b57bc1d6b89bfaa4ad34dc1ea872f97dd7b59f3"
     },
     {
-      "id": 913627409,
+      "id": 915015815,
       "name": "release-provenance.json",
-      "size": 731,
+      "size": 855,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/913627409",
-      "digest": "sha256:70c531caa8cee28f4c2e2de45b520638f42f1b16dce7d8a912a9f775e88c5843"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/915015815",
+      "digest": "sha256:0b218f6d8953603ea9d5a320f595e79447f8a97f3656218c0b4eb49929cee7b5"
     }
   ],
   "downloads_open": true
