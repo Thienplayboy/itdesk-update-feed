@@ -1,108 +1,108 @@
 {
-  "id": 495514069,
-  "tag_name": "v0.10.18",
-  "name": "SnakeOps v0.10.18 · Windows Server & Ubuntu",
-  "body": "# SnakeOps 0.10.18\n\n- Thiết kế lại NOC: canvas sơ đồ ở trung tâm, thanh cảnh báo gọn, chế độ vận hành/chỉnh bố cục/TV rõ hơn, hỗ trợ giao diện sáng/tối và màn hình hẹp. Thêm thư viện icon thiết bị, camera CCTV và đầu ghi riêng; phân biệt đường LAN/WAN/Wi-Fi, giữ vị trí, kích thước và điểm uốn đã lưu.\n- Cải thiện nối cổng và cấu hình widget theo thiết bị/nguồn, nội dung và bố trí. Giữ ifIndex thực tế, cảnh báo dữ liệu thiếu/cũ và các ngưỡng hiện có; không suy ra cổng vật lý hoặc trạng thái Internet từ Link Up.\n- Bổ sung ICMP/Ping qua NetXMS cho thiết bị không có SNMP. Kết quả phụ thuộc thiết bị cho phép ICMP và đường mạng từ server; không thay dữ liệu thiếu bằng trạng thái bình thường.\n- Tickets có dashboard xu hướng tiếp nhận/hoàn tất, phân bố trạng thái, thống kê phân công hiện tại và hiệu quả xử lý theo nhân viên, cùng avatar hồ sơ nếu có. Quyền xem, phạm vi dữ liệu và phân biệt phân công hiện tại/lịch sử được giữ nguyên.\n- Sửa luồng kết nối Remote khi khung điều khiển tải chậm. Thông tin phụ kiện trên phiếu bàn giao có thể chỉnh hoặc để trống khi thông tin thu thập không đúng; bản xem trước, lưu và in dùng cùng nội dung đã xác nhận.\n- Thêm 11 mẫu nhập tài sản thủ công: máy tính/máy chủ, switch, router, Wi-Fi/AP, firewall, camera, NVR/DVR, NAS/SAN, máy in, UPS và tùy chỉnh. Hãng/model/serial và thông số mạng tùy chọn; đổi mẫu giữ bản nháp và thông tin cũ của trường bị ẩn.\n- Cải thiện đọc QR/mã vạch từ ảnh xoay, đảo màu hoặc mã nhỏ lệch trong ảnh; yêu cầu xem lại trước khi điền serial, phân biệt QR mở hồ sơ với mã S/N. Thêm QR phóng to nền trắng và ưu tiên địa chỉ công khai hợp lệ đã cấu hình để dùng trên thiết bị khác. Nhãn in với địa chỉ cũ sai cần in lại.\n- Bao gồm thư viện nhận dạng thiết bị offline từ IANA/LibreNMS và mẫu mặt trước được xác nhận. Đây là dữ liệu tham khảo nhận dạng; không phải mọi model đều có cảm biến hay bố trí cổng vật lý đã xác minh.\n\n## Cập nhật và giới hạn\n\nChỉ sử dụng bộ cài của đúng phiên bản sau khi các kiểm thử Windows, Ubuntu và HTTPS hoàn tất. Gói đầy đủ dùng cho máy mới hoặc sửa/bổ sung lõi dịch vụ; gói Windows runtime giữ các lõi đã cài. Việc đưa mã nguồn/tag lên GitHub chưa đồng nghĩa bộ cài đã được công bố hoặc server công ty đã cập nhật.\n\nCamera quét trực tiếp trong trình duyệt cần HTTPS và quyền camera. Trên IP qua HTTP, dùng chụp/chọn ảnh, máy đọc mã vạch hoặc nhập tay. Điện thoại cần truy cập được địa chỉ trong QR; không tự đổi DNS, mở firewall hay cài chứng chỉ. Chưa xác nhận camera vật lý của điện thoại người dùng hoặc các thay đổi mới trên mạng công ty. Không có thay đổi schema database trong phần tính năng mới này.\n\nMã nguồn giữ riêng tư. Kênh công bố bộ cài và metadata chỉ cập nhật sau khi xác minh đúng artifact, mã nguồn và kết quả kiểm thử; không dùng lại bộ cài phiên bản cũ dưới tên mới.\n",
-  "published_at": "2026-12-24T02:19:44Z",
+  "id": 495730368,
+  "tag_name": "v0.10.25",
+  "name": "SnakeOps v0.10.25 - Windows Server & Ubuntu",
+  "body": "# SnakeOps 0.10.25\n\nRemote đi cùng bộ cài Agent Windows: nhúng sẵn MeshAgent gốc đã ghim checksum, lấy cấu hình riêng khi đăng ký và tự khởi động dịch vụ. Máy dùng Agent cũ cần cập nhật Agent một lần. Phiên xem/điều khiển vẫn cần người có quyền chủ động kết nối.\n\nAgent tiếp tục kiểm tra dịch vụ và kết nối sau lần cài đầu, tự khởi động lại Remote khi dịch vụ bị dừng. Giao diện thu gọn phần sửa chữa vào Bảo trì Remote; phân biệt lệnh chờ, đang chạy, offline, quá hạn và lỗi. Remote đã online được ưu tiên hơn lỗi của lệnh cũ. Khi không đọc được trạng thái, nút kết nối không giữ thông tin sẵn sàng cũ.\n\nGiữ giao thức tương thích Agent/server cũ, đăng ký máy, phân quyền phiên và kiểm tra TLS. Không có migration database. Bản cài Ubuntu cũng cung cấp Agent Windows đã tích hợp Remote; Linux không được gán khả năng Remote Windows.\n\nXem hướng dẫn Remote Agent đi cùng mã nguồn về cập nhật máy đang dùng và điều kiện mạng. Việc cài sẵn thành phần không bảo đảm kết nối nếu máy offline hoặc cấu hình tên miền/chứng chỉ chưa đúng.\n\nChạy lại bộ cài trên máy đã đăng ký hợp lệ với cùng server sẽ giữ đăng ký và không hỏi mã đăng ký mới. Chế độ cài im lặng dừng rõ ràng nếu cần đăng ký mới nhưng chưa được cấp mã/profile.\n\nBuild Windows khôi phục đúng biến môi trường giữa Agent và updater; thiếu gói Remote trong bản Agent sản xuất vẫn bị chặn bằng kiểm tra checksum và tự kiểm tra cả hai executable.\n\nCài Remote với cấu hình tách rời truyền định danh dịch vụ cố định qua tham số cài đặt và chép cấu hình sang thư mục dịch vụ trước khi dọn tệp tạm. Dịch vụ đọc cấu hình khi khởi động; không nhập cấu hình chuỗi vào bộ nhớ tạm của bộ cài upstream vì gây lỗi Windows 123. QA kiểm tra tệp cấu hình đã được giữ, checksum executable đã cài và kết nối sau khi khởi động lại dịch vụ.\n\nKiểm tra và tự khởi động lại Remote dùng cùng khóa với lệnh vận hành, tránh tranh chấp khi đang sửa hoặc cập nhật thành phần.\n\nServer loại bỏ phần dịch hộp thoại cài đặt do MeshCentral tự thêm trước khi kiểm tra cấu hình kết nối. Cấu hình gửi cho Agent vẫn giới hạn 16KB, giữ định danh dịch vụ cố định và kiểm tra TLS. QA gọi thật API cấu hình trên Windows và Ubuntu trước khi thử cài Agent.\n\nCập nhật server lên 0.10.25 trước, sau đó Cập nhật Agent một lần trên máy đang online.\n",
+  "published_at": "2026-12-24T06:46:27Z",
   "draft": false,
   "prerelease": false,
-  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.18",
+  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.25",
   "assets": [
     {
-      "id": 931796162,
+      "id": 932849763,
       "name": "install-one-line.txt",
       "size": 251,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796162",
-      "digest": "sha256:7366326d67a4b3409293dd96a061be7688a094e66459989d0fe9d173a33f50da"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849763",
+      "digest": "sha256:47b621fc8b50ab0305fc4793e20796f2f0504f0a114b825cc5a9c28c16eaaaaa"
     },
     {
-      "id": 931796163,
+      "id": 932849766,
       "name": "install-windows.ps1",
       "size": 1856,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796163",
-      "digest": "sha256:929c16fa45189f8e917a1d530caaf395205965d400d99705178056f14fcf11b3"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849766",
+      "digest": "sha256:89617fd9ff2b6e5a4e9dadd78a883cc894ef0253f1fa10201bf9d790cbc123f0"
     },
     {
-      "id": 931796166,
+      "id": 932849761,
       "name": "install-windows.ps1.sha256",
       "size": 87,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796166",
-      "digest": "sha256:2a99fae0885fb003f3fa188a1571cbd9a709244b254155a4670f08038b5a0c3a"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849761",
+      "digest": "sha256:1b0d69aca7fbdb49a0353208c8bb7235a780959fca00cc384432e37f9090c50f"
     },
     {
-      "id": 931796164,
+      "id": 932849764,
       "name": "install.sh",
       "size": 3951,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796164",
-      "digest": "sha256:203dcb7796fc85f0718e75fa4415e7eb326758f1c97e1cd33e5f403429a6ceb0"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849764",
+      "digest": "sha256:30ee56762a1d8d2f062a3bb6a2ba64a557cffbb332ddf20ba93b7f0943296f57"
     },
     {
-      "id": 931796165,
+      "id": 932849765,
       "name": "install.sh.sha256",
       "size": 78,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796165",
-      "digest": "sha256:888874a5378ca52200a86f850ba1ce7b98272c9ca30d2523e5edace2398622e2"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849765",
+      "digest": "sha256:2750cb4a36413b3d1096ea32dcca11805abcda27b6428d98e20c2e0367d4269a"
     },
     {
-      "id": 931796226,
-      "name": "itdesk-0.10.18-linux-x86_64.tar.gz",
-      "size": 751097225,
+      "id": 932849813,
+      "name": "itdesk-0.10.25-linux-x86_64.tar.gz",
+      "size": 762086747,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796226",
-      "digest": "sha256:c95e398c6152f70d7d38dc2a1f40d162ccae8d4ff45d2d18d49a40c841d69395"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849813",
+      "digest": "sha256:1d267e0758987cf99b714a2f6e9702c789c33364b6048dd455a4f47f6dbd5365"
     },
     {
-      "id": 931796227,
-      "name": "itdesk-0.10.18-linux-x86_64.tar.gz.sha256",
+      "id": 932849821,
+      "name": "itdesk-0.10.25-linux-x86_64.tar.gz.sha256",
       "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796227",
-      "digest": "sha256:6c33c86091775e3f4f931afd519efa83c7db2d379b71638f554799b95d7a7872"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849821",
+      "digest": "sha256:4fe1bb46795853da1ca8b8ef455ae707a373c076bc8a8692d4eea8664028299c"
     },
     {
-      "id": 931796238,
-      "name": "itdesk-0.10.18-windows-server-x86_64-setup.zip",
-      "size": 620256930,
+      "id": 932849820,
+      "name": "itdesk-0.10.25-windows-server-x86_64-setup.zip",
+      "size": 631129949,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796238",
-      "digest": "sha256:02523a7dfadbc705b4fd3bb47ea7cebca58902aef2270f14e5c2143f6042c979"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849820",
+      "digest": "sha256:19d86fd85ca230cd1aa977c85c786dda3f76f761f76e79ac711e83e84b3a0bb8"
     },
     {
-      "id": 931796239,
-      "name": "itdesk-0.10.18-windows-server-x86_64-setup.zip.sha256",
+      "id": 932849823,
+      "name": "itdesk-0.10.25-windows-server-x86_64-setup.zip.sha256",
       "size": 114,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796239",
-      "digest": "sha256:12d1e624abcc258474b4970162b0224f4f9fc7ff25e8d67665fa061ea4ec1565"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849823",
+      "digest": "sha256:2f128b41be7613f34cc916d3f0242610d3926f1f8c40b1a694517f47f4b2aae1"
     },
     {
-      "id": 931796235,
-      "name": "itdesk-0.10.18-windows-x86_64.zip",
-      "size": 48873665,
+      "id": 932849825,
+      "name": "itdesk-0.10.25-windows-x86_64.zip",
+      "size": 59753265,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796235",
-      "digest": "sha256:1bfbbf59126cfd5d6c9572bea0a40043c15f71a596ca79563a3b7015f9b189c8"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849825",
+      "digest": "sha256:ed048ad77a442ecda7783d643158823638510cbf2a21d845448343a957fe242f"
     },
     {
-      "id": 931796311,
-      "name": "itdesk-0.10.18-windows-x86_64.zip.sha256",
+      "id": 932849911,
+      "name": "itdesk-0.10.25-windows-x86_64.zip.sha256",
       "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796311",
-      "digest": "sha256:b22a9349c3fa2c95e76758f1cfbae85e7859e17da27023068a451a1a9e507840"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849911",
+      "digest": "sha256:367b351d39b12a6307ee322da3372b76faab107e6a3a65d552d795c6da7a7eda"
     },
     {
-      "id": 931796324,
+      "id": 932849912,
       "name": "release-provenance.json",
-      "size": 860,
+      "size": 1195,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/931796324",
-      "digest": "sha256:93c5df8c61f3a07cfc555c9831cd3536a5d02ef34983db0cf50ba57e652e112b"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/932849912",
+      "digest": "sha256:4a67954c4d5df473d061301d515d087ea868bbe74b66fa8cb78756691ab9eab7"
     }
   ],
   "downloads_open": true
