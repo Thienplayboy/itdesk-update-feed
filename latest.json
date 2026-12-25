@@ -1,108 +1,108 @@
 {
-  "id": 495868934,
-  "tag_name": "v0.10.27",
-  "name": "SnakeOps v0.10.27 - Windows Server & Ubuntu",
-  "body": "# SnakeOps 0.10.27\n\n- Sửa kết nối Remote qua reverse proxy HTTPS: địa chỉ Agent theo tên miền đã cấu hình và lấy đúng chứng chỉ proxy theo SNI. Giữ nguyên khóa/định danh máy, đường dẫn Remote và cấu hình chứng chỉ tùy chỉnh.\n- Giữ bộ Remote đi cùng Agent Windows từ0.10.25; máy cũ cập nhật server trước rồi cập nhật Agent một lần.\n\nBộ cài Windows Server và Ubuntu được kiểm tra trên máy ảo riêng; nguồn/tag, checksum gói và bằng chứng kiểm thử nằm trong release-provenance.json. Kiểm tra này không thay thế việc nghiệm thu máy trạm, mạng và phiên điều khiển thực tế tại công ty.\n\nCác tệp tải công khai tiếp tục dùng cửa sổ tạm đã có. Không chứa database, tài khoản, token Agent hoặc khóa riêng của hệ thống vận hành.\n",
-  "published_at": "2026-12-24T09:11:00Z",
+  "id": 497397365,
+  "tag_name": "v0.10.29",
+  "name": "SnakeOps v0.10.29 - Windows Server & Ubuntu",
+  "body": "# SnakeOps 0.10.29\r\n\r\nWindows workstation support now includes two-way user chat, desktop notices with explicit acknowledgment, selected-user wallpaper, screen lock and temporary physical keyboard/mouse suppression. Input suppression requires the operator's active control session, has a 120-second hard limit, a short renewal lease and Ctrl+Alt+Shift+F12 emergency restore on the workstation. Remote-injected input remains allowed.\r\n\r\nLocal Windows account administration is restricted to SnakeOps administrators. The Agent checks the actual local name/SID, protects built-in/service accounts and the last enabled local administrator, and uses Windows account APIs. Password reset requires HTTPS on both browser and Agent connections, explicit confirmation and an expiring one-use in-memory secret. Passwords are excluded from jobs, database history, process arguments and receipts. Windows password policy still applies. AD/Entra and domain-controller account changes are unsupported.\r\n\r\nSupport actions select an actual Windows logon session, retain message drafts by recipient, distinguish display from acknowledgment, and fail closed for stale/offline or changed sessions. Conversation content is cleaned up after 30 days. Existing Remote enrollment, HTTPS/SNI identity retention, power/file/software operations and records remain available.\r\n\r\nUpdate the server first, then update Windows Agents to 0.10.29. Native package and support acceptance is required by the release workflow; release-provenance.json records the exact source and run. CI fixtures do not replace on-site physical hardware, LAN/WAN or company-device acceptance. No company deployment is performed by publishing this release.\r\n\r\nAll nine native/platform jobs in workflow51794008562 (attempt1) passed at immutable source da81536a3f5b6aa16dd4eaca280c5ddb63e049c0. GitHub declined to start its final aggregation job because of account billing/spending limits, including a retry. The same tested staging packages were assembled locally through authenticated GitHub CLI, verifying their run/source identity, storage digests, checksum files, archive versions and native reports. The overall CI run remains marked failure because aggregation never started; release-provenance.json records local completion. Billing settings were unchanged and no required native acceptance check was skipped.\r\n",
+  "published_at": "2026-12-25T14:24:01Z",
   "draft": false,
   "prerelease": false,
-  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.27",
+  "html_url": "https://github.com/Thienplayboy/itdesk-updates/releases/tag/v0.10.29",
   "assets": [
     {
-      "id": 933475641,
+      "id": 941010274,
       "name": "install-one-line.txt",
       "size": 251,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475641",
-      "digest": "sha256:f3566b734e41d8df70fd788a09c876c1a0ba20deea340248c631020998a58137"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010274",
+      "digest": "sha256:5727caf6127fb3d2b1f107990b6df39033eb016643628faf33a9c6ff1700221b"
     },
     {
-      "id": 933475646,
+      "id": 941010282,
       "name": "install-windows.ps1",
       "size": 1856,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475646",
-      "digest": "sha256:685eca11a93b409334839b59601d6d8f9f104151a973491aefa0c8e24566c8c1"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010282",
+      "digest": "sha256:402ca8540b8b1663f53386868bca544ae05e5ad69e9222026bebecf1fd88e540"
     },
     {
-      "id": 933475644,
+      "id": 941010270,
       "name": "install-windows.ps1.sha256",
       "size": 87,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475644",
-      "digest": "sha256:434226ccbd0e437b242616c092b13558a6091d6a972331e97d89bda89f244942"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010270",
+      "digest": "sha256:4e04a4f9fe0aadfc472d136105f5c5497f64120dc6bbbc55b17a3fcb92adbc3e"
     },
     {
-      "id": 933475642,
+      "id": 941010271,
       "name": "install.sh",
       "size": 3951,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475642",
-      "digest": "sha256:89a40a10cbdd69e023d9a3c41774e6327a5226d782073a54bf03d51bb11bee40"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010271",
+      "digest": "sha256:f5c2d4b8f10def402dd17a8e2b36c700a8d5e468890a4ffe7d07cdbbc3b05f91"
     },
     {
-      "id": 933475640,
+      "id": 941010277,
       "name": "install.sh.sha256",
       "size": 78,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475640",
-      "digest": "sha256:d375e8e9a543dc4b402a05f805f42304fc7476d4ff77ab310d028ab29d718460"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010277",
+      "digest": "sha256:e750ab7d30ab064db6ec49324694b3dd140168cc5adf42ea41728aade23bacb0"
     },
     {
-      "id": 933475696,
-      "name": "itdesk-0.10.27-linux-x86_64.tar.gz",
-      "size": 762116915,
+      "id": 941010335,
+      "name": "itdesk-0.10.29-linux-x86_64.tar.gz",
+      "size": 762364097,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475696",
-      "digest": "sha256:8b6cde5ef4d1172e41651d36b7c6c4ea43b39a285432b6f0d6bb72a79ced06f0"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010335",
+      "digest": "sha256:7b8f881cc253563c8ba19a75c4b9ab95caec3e8f87dda0e6c676309f6ed9a84f"
     },
     {
-      "id": 933475703,
-      "name": "itdesk-0.10.27-linux-x86_64.tar.gz.sha256",
+      "id": 941010394,
+      "name": "itdesk-0.10.29-linux-x86_64.tar.gz.sha256",
       "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475703",
-      "digest": "sha256:83cfcca722b7b39ce510337597cdf3ab41aceeb6567ee543ed1c6ddce4beb91b"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010394",
+      "digest": "sha256:470f040c7b579444ae0d5541e8fea466b78d473e00c93af5cd9db8e6b28e14af"
     },
     {
-      "id": 933475702,
-      "name": "itdesk-0.10.27-windows-server-x86_64-setup.zip",
-      "size": 631138241,
+      "id": 941010346,
+      "name": "itdesk-0.10.29-windows-server-x86_64-setup.zip",
+      "size": 631362581,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475702",
-      "digest": "sha256:364af6b4f11889d95615ad48963ce39eb4fc559b472b130aaeba11fcd0eb188b"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010346",
+      "digest": "sha256:406364bc50a9760045c2b58196997e9538d7cea002928e36f15d80cb210a2469"
     },
     {
-      "id": 933475704,
-      "name": "itdesk-0.10.27-windows-server-x86_64-setup.zip.sha256",
+      "id": 941010364,
+      "name": "itdesk-0.10.29-windows-server-x86_64-setup.zip.sha256",
       "size": 114,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475704",
-      "digest": "sha256:7b871bcb5aea73fbccb2705a6f10ffaaf7588a2d7233b225e4efafc3d167ca30"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010364",
+      "digest": "sha256:6067dc76f2b4da5cec58e0a1ae9ea0e0061cb498893d7a9aca4f9b9961bdef83"
     },
     {
-      "id": 933475706,
-      "name": "itdesk-0.10.27-windows-x86_64.zip",
-      "size": 59758643,
+      "id": 941010398,
+      "name": "itdesk-0.10.29-windows-x86_64.zip",
+      "size": 60011186,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475706",
-      "digest": "sha256:363377934432d38b671a5c036f1f5dcc7ca72c81d6cb02d144d7f4d857fcfa1a"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010398",
+      "digest": "sha256:a3040a0d4f5b5191709d38ec532ca28db5a70ac6cfd5767147a685ed5c964c6c"
     },
     {
-      "id": 933475807,
-      "name": "itdesk-0.10.27-windows-x86_64.zip.sha256",
+      "id": 941010475,
+      "name": "itdesk-0.10.29-windows-x86_64.zip.sha256",
       "size": 101,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475807",
-      "digest": "sha256:0bdb3c41d6bae657cbbfa6e6978204d44e2735dd9bdb3d6c4fd6d7a7068426c4"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010475",
+      "digest": "sha256:d34b404fc861bafb1a4b6de66f87b8154dddabb9352a7685364a4b72a408bf5f"
     },
     {
-      "id": 933475805,
+      "id": 941010482,
       "name": "release-provenance.json",
-      "size": 1721,
+      "size": 3466,
       "state": "uploaded",
-      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/933475805",
-      "digest": "sha256:473214f81be412fdf862a35642c9823d59f4e69b87bd394e47e9de86923db304"
+      "url": "https://api.github.com/repos/Thienplayboy/itdesk-updates/releases/assets/941010482",
+      "digest": "sha256:7bae5454bf3ce4dac0866bf0d58ea000cad2177ffffc1cdbd5100908fe251e64"
     }
   ],
   "downloads_open": true
